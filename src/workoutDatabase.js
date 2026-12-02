@@ -107,7 +107,7 @@ export const WORKOUT_DATABASE = {
       'Stiff-Legged Deadlifts',
       'Lying Leg Curls (Machine)',
       'Seated Leg Curls (Machine)',
-      'Standing Single-Arm Leg Curls',
+      'Standing Single-Leg Curls',
       'Glute-Ham Raises (GHR)',
       'Nordic Hamstring Curls',
       'Stability Ball Leg Curls'

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Fire Workout Tracker</string>
+    <string name="title_activity_main">Fire Workout Tracker</string>
+    <string name="package_name">in.fireapps.workouttracker</string>
+    <string name="custom_url_scheme">in.fireapps.workouttracker</string>
+</resources>
